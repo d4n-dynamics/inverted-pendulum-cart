@@ -1,0 +1,55 @@
+# ===== MATLAB / Simulink generated files =====
+slprj/
+*_ert_rtw/
+*_grt_rtw/
+codegen/
+*.slxc
+*.asv
+*.autosave
+*.mex*
+*.slx.r20*
+*.mldatx
+
+# ===== Build outputs for the STM32 =====
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.d
+
+# ===== STM32CubeMX generated code: keep only the .ioc files =====
+**/Core/
+**/Drivers/
+**/Middlewares/
+**/SW4STM32/
+**/STM32CubeIDE/
+**/MDK-ARM/
+**/EWARM/
+**/.mxproject
+*.ioctmp
+**/firmware/*/script
+
+# ===== LaTeX auxiliary files (reports in docs/) =====
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+
+# ===== Videos kept locally (too large for GitHub; the READMEs use GIFs) =====
+**/docs/videos/motor_run.mp4
+**/docs/videos/*_raw.mp4
+**/docs/videos/cart_pi_test.mp4
+**/docs/videos/pendulum_test.mp4
+
+# ===== Operating system files =====
+Thumbs.db
+desktop.ini
+.DS_Store
